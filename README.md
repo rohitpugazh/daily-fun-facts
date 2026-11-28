@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Butte County, South Dakota is the geographical center of the U.S.
+> If you keep a goldfish in the dark room, it will eventually turn white.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
