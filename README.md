@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> There are 336 dimples on a regulation golf ball.
+> 1 in 5 of the world's doctors are Russian.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
