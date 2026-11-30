@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Some individuals express concern sharing their soap, rightly so, considering 75% of all people wash from top to bottom.
+> "Dreamt" is the only English word that ends in the letters "mt." 
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
