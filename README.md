@@ -1,12 +1,12 @@
 # 🌟 Daily Fun Fact
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_01-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_02-blue?style=flat-square)
 
 **Latest Fun Fact:**
 
-> Abraham Lincoln’s ghost is said to haunt the White House.
+> February 1865 is the only month in recorded history not to have a full moon.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
