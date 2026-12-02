@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> February 1865 is the only month in recorded history not to have a full moon.
+> In Japan, watermelons are squared. It's easier to stack them that way.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
