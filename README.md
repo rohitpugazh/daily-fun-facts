@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Nearly 80% of all animals on earth have six legs.
+> 28% of Africa is classified as wilderness. In North America, its 38%.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
