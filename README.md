@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> It has been estimated that humans use only 10% of their brain.
+> Rats and horses can’t vomit.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
