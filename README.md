@@ -1,12 +1,12 @@
 # 🌟 Daily Fun Fact
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_04-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_05-blue?style=flat-square)
 
 **Latest Fun Fact:**
 
-> Rats and horses can’t vomit.
+> The word Pennsylvania is misspelled on the Liberty Bell.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
