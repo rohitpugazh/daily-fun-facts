@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The word Pennsylvania is misspelled on the Liberty Bell.
+> `Obsession` is the most popular boat name.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
