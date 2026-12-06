@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Elephants are the only mammals that cannot jump.
+> Paraskevidekatriaphobia means fear of Friday the 13th, which occurs one to three times a year.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
