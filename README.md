@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> In 10 minutes, a hurricane releases more energy than all of the world's nuclear weapons combined.
+> There are 240 dots on an arcade Pac-Man game
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
