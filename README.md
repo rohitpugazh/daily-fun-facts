@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> There are 1,575 steps from the ground floor to the top of the Empire State building.
+> Some worms will eat themselves if they can't find any food!
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
