@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Greece's national anthem has 158 verses.
+> Hedenophobic means fear of pleasure.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
