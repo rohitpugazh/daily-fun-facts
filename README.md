@@ -1,10 +1,10 @@
 # 🌟 Daily Fun Fact
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_08-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_09-blue?style=flat-square)
 
 **Latest Fun Fact:**
 
-> Some worms will eat themselves if they can't find any food!
+> Greece's national anthem has 158 verses.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
