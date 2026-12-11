@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Sex is the safest tranquilizer in the world. IT IS 10 TIMES MORE EFFECTIVE THAN VALIUM.
+> 1 in 8 Americans has worked at a McDonalds restaurant.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
