@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Prince Charles is an avid collecter of toilet seats.
+> Women manage the money and pay the bills in  75% of all Americans households.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
