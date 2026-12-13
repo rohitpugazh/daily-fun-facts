@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Your stomach has to produce a new layer of mucus every 2 weeks otherwise it will digest itself.
+> Every person, including identical twins, has a unique eye & tongue print along with their finger print.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
