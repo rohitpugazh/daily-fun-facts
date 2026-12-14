@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Facetious and abstemious contain all the vowels in the correct order, as does arsenious, meaning "containing arsenic."  
+> A jellyfish is 95 percent water!
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
