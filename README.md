@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Half of all bank robberies take place on a Friday.
+> 166,875,000,000 pieces of mail are delivered each year in the US
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
