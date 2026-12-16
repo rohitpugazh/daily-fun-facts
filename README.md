@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The Michelin man is known as Mr. Bib. His name was Bibendum in the company’s first ads in 1896.
+> The average human head weighs about 8 pounds.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
