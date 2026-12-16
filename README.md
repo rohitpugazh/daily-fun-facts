@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> The average human head weighs about 8 pounds.
+> A pig`s orgasm lasts for 30 minutes.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
