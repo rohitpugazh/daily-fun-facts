@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The fingerprints of koala bears are virtually indistinguishable from those of humans, so much so that they can be easily confused at a crime scene.
+> Your stomach has to produce a new layer of mucus every 2 weeks otherwise it will digest itself.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
