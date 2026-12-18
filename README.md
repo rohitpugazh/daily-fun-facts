@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Daylight Saving Time is not observed in most of the state of Arizona and parts of Indiana.
+> Ketchup was sold in the 1830s as medicine.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
