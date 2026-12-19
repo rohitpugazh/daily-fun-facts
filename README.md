@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> The sweat drops drawn in cartoon comic strips are called pleuts.
+> Your heart beats over 100,000 times a day!
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
