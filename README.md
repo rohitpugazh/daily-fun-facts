@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Each king in a deck of playing cards represents a great king from history. Spades - King David, Clubs - Alexander the Great, Hearts - Charlemagne, and Diamonds - Julius Caesar.
+> The sweat drops drawn in cartoon comic strips are called pleuts.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
