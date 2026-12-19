@@ -1,12 +1,12 @@
 # 🌟 Daily Fun Fact
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_18-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_19-blue?style=flat-square)
 
 **Latest Fun Fact:**
 
-> Ketchup was sold in the 1830s as medicine.
+> Each king in a deck of playing cards represents a great king from history. Spades - King David, Clubs - Alexander the Great, Hearts - Charlemagne, and Diamonds - Julius Caesar.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
