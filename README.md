@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> It takes 3,000 cows to supply the NFL with enough leather for a year`s supply of footballs.
+> Blondes have more hair than dark-haired people do.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
