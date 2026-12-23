@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> 1 in every 4 Americans has appeared someway or another on television.
+> The storage capacity of human brain exceeds 4 Terabytes.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
