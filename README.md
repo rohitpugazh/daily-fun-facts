@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Ninety percent of New York City cabbies are recently arrived immigrants.
+> The Black Death reduced the population of Europe by one third in the period from 1347 to 1351.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
