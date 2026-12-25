@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> Any free-moving liquid in outer space will form itself into a sphere, because of its surface tension.
+> There are more psychoanalysts per capita in Buenos Aires than any other place in the world.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
