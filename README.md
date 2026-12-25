@@ -1,10 +1,10 @@
 # 🌟 Daily Fun Fact
 
-![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_24-blue?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Last_Updated-2026_12_25-blue?style=flat-square)
 
 **Latest Fun Fact:**
 
-> The Black Death reduced the population of Europe by one third in the period from 1347 to 1351.
+> Any free-moving liquid in outer space will form itself into a sphere, because of its surface tension.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
