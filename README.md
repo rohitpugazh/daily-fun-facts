@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Cher's last name was "Sarkissian." She changed it because no one could pronounce it.
+> Larry Lewis ran the 100-yard dash in 17.8 seconds in 1969, thereby setting a new world`s record for runners in the 100-years-or-older class. He was 101.
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
