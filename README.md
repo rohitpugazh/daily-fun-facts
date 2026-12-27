@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> You burn more calories sleeping than you do watching TV.
+> Every time you lick a stamp, you consume 1/10 of a calorie.
 
 [Source](http://www.djtech.net/humor/useless_facts.htm)
 
