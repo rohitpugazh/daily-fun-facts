@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The Bible, the world's best-selling book, is also the world's most shoplifted book.
+> The Amazon is the world's largest river, 3,890 miles (6,259 km) long.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
