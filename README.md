@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The Hawaiian alphabet has only 12 letters.
+> US Dollar bills are made out of cotton and linen.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
