@@ -4,7 +4,7 @@
 
 **Latest Fun Fact:**
 
-> The word “maverick” came into use after Samuel Maverick, a Texan refused to brand his cattle.
+> Netherlands is the only country with a national dog.
 
 [Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
