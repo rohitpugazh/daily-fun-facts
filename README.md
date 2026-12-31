@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Ninety percent of all species that have become extinct have been birds.
+> “Ithyphallophobia" is a morbid fear of seeing, thinking about or having an erect penis.
 
-[Source](http://www.djtech.net/humor/useless_facts.htm)
+[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
 
 ---
 
