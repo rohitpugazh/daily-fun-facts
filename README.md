@@ -4,9 +4,9 @@
 
 **Latest Fun Fact:**
 
-> Chinese Crested dogs can get acne. 
+> A jellyfish is 95 percent water!
 
-[Source](https://www.djtech.net/humor/shorty_useless_facts.htm)
+[Source](http://www.djtech.net/humor/useless_facts.htm)
 
 ---
 
